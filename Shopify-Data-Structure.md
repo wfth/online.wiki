@@ -7,3 +7,5 @@ If customers could not purchase a Series then we could use Collections to group 
 
 * Series are Products with a Description that lists the Sermons that belong to it
 * Sermons are Products with a Description that names the Series the Sermon belongs to
+
+Broadcasts are not Products because they cannot be purchased, but a Broadcast has a relationship to a Product.
